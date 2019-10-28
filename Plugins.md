@@ -1,3 +1,5 @@
+#Plugins
+##Einige Ideen für Plugins, die noch verwendet werden können
 
 * [Waypoints](http://imakewebthings.com/waypoints/)
 * [Animation](https://github.com/daneden/animate.css)
